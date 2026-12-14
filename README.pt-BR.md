@@ -13,9 +13,8 @@ RTL8192EU, USB ID `2357:0107`) funcionar no **R36S com dArkOSRE** (kernel
 instala o módulo `8192eu.ko` compilado contra a árvore do kernel do ArkOS
 (christianhaitian/linux, branch `odroidgoA-4.4.y`, mesma base 4.4.189 do dArkOSRE).
 
-> ⚠️ Compilado e verificado estruturalmente (arquitetura, vermagic e alias USB),
-> mas **ainda não testado num R36S físico**. Se algo der errado, o desinstalador
-> desfaz tudo.
+> ✅ **Testado e funcionando** num R36S físico com dArkOSRE e um TL-WN821N v6.
+> Se algo der errado no seu aparelho, o desinstalador desfaz tudo.
 
 ## O que tem no pacote
 

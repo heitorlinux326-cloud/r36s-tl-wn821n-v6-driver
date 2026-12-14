@@ -14,9 +14,9 @@ ArkOS kernel tree (christianhaitian/linux, branch `odroidgoA-4.4.y`, the same
 > `8192eu.ko` module plus the install/uninstall scripts. This repository
 > holds the documentation and scripts; the binary ships as a release asset.
 
-> ⚠️ Compiled and structurally verified (architecture, vermagic and USB
-> alias), but **not yet tested on a physical R36S**. If something goes wrong,
-> the uninstaller undoes everything.
+> ✅ **Tested and working** on a physical R36S running dArkOSRE with a
+> TL-WN821N v6. If something goes wrong on your setup, the uninstaller
+> undoes everything.
 
 ## What's in the package
 

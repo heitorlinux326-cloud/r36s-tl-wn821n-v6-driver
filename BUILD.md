@@ -1,8 +1,8 @@
 # Build notes — 8192eu.ko for R36S dArkOSRE (kernel 4.4.189)
 
-How the `8192eu.ko` in the release was compiled (2026-12-14). The module is
-**not yet tested on physical hardware**; it was verified structurally only
-(aarch64 ELF, vermagic, USB alias).
+How the `8192eu.ko` in the release was compiled (2026-12-14). The module was
+verified structurally (aarch64 ELF, vermagic, USB alias) and then **tested
+and confirmed working** on a physical R36S running dArkOSRE.
 
 ## Target
 
